@@ -6,9 +6,9 @@ Application and website source code are private. This repository contains distri
 
 ## macOS
 
-Apple Silicon, macOS 13 or later. Version 1.8.6. Ad-hoc signed; not Apple-notarized.
+Apple Silicon, macOS 13 or later. Version 1.8.7. Ad-hoc signed; not Apple-notarized.
 
-[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.6/Oncore-1.8.6-mac-arm64.dmg)
+[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.7/Oncore-1.8.7-mac-arm64.dmg)
 
 With Homebrew installed:
 
@@ -18,9 +18,9 @@ brew install --cask juanescalante0942/tap/oncore
 
 ## Windows
 
-Experimental x64 build, version 0.9.6. Unsigned installer.
+Experimental x64 build, version 0.9.7. Unsigned installer.
 
-[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.6/Oncore-Setup-0.9.6-x64.exe)
+[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.7/Oncore-Setup-0.9.7-x64.exe)
 
 [WinGet draft submission #490118](https://github.com/microsoft/winget-pkgs/pull/490118) is pending Windows install validation, owner completion of Microsoft’s contributor agreement, and Microsoft review/indexing. Use the direct installer until the package is available in the catalog. The intended package ID is `JuanEscalante.Oncore`.
 
@@ -59,3 +59,9 @@ Smooth notch silhouettes and hover expansion, always-visible slim lyrics, indepe
 Includes compact album covers and smaller playback indicators, camera-aware MacBook placement, always-visible slim lyrics, smooth hover expansion and song-position seeking. Adds Black, Transparent and Glass backgrounds with independent tint/opacity, while retaining customizable blurred album artwork and smooth crossfades. Mac uses native blur and compositor-driven indicator animation; Windows uses glassmorphic translucency. Redundant hidden-control, geometry, lyric and Studio work is reduced. Reduce Motion and Reduce Transparency are respected. Saved settings and presets are preserved.
 
 The signed policies require Mac 1.8.6 and Windows 0.9.6 after an authenticated update check. Builds without the updater require one manual installation.
+
+## Required settings redesign — Mac 1.8.7 / Windows 0.9.7
+
+Clear section dividers, contextual page headings and grouped sidebar navigation make settings easier to scan. Notch stays inside Layout with separate Compact size, Hover expansion, Surface and Album artwork groups. Floating overlay controls are explicitly scoped. App and Studio task groups, selected native sub-tabs, responsive Windows controls and reduced-motion navigation feedback improve usability. Windows also restores the upward lyric slide for Smooth lyric motion, including notch mode. Existing settings and presets are preserved.
+
+The signed policies require Mac 1.8.7 and Windows 0.9.7 after an authenticated update check. Builds without the updater require one manual installation.
