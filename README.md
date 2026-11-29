@@ -6,9 +6,9 @@ Application and website source code are private. This repository contains distri
 
 ## macOS
 
-Apple Silicon, macOS 13 or later. Version 1.8.5. Ad-hoc signed; not Apple-notarized.
+Apple Silicon, macOS 13 or later. Version 1.8.6. Ad-hoc signed; not Apple-notarized.
 
-[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.5/Oncore-1.8.5-mac-arm64.dmg)
+[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.6/Oncore-1.8.6-mac-arm64.dmg)
 
 With Homebrew installed:
 
@@ -18,9 +18,9 @@ brew install --cask juanescalante0942/tap/oncore
 
 ## Windows
 
-Experimental x64 build, version 0.9.5. Unsigned installer.
+Experimental x64 build, version 0.9.6. Unsigned installer.
 
-[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.5/Oncore-Setup-0.9.5-x64.exe)
+[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.6/Oncore-Setup-0.9.6-x64.exe)
 
 [WinGet draft submission #490118](https://github.com/microsoft/winget-pkgs/pull/490118) is pending Windows install validation, owner completion of Microsoft’s contributor agreement, and Microsoft review/indexing. Use the direct installer until the package is available in the catalog. The intended package ID is `JuanEscalante.Oncore`.
 
@@ -53,3 +53,9 @@ Adds settings search, nine-section Mac navigation with App and Studio, context-s
 ## Required notch refinement — Mac 1.8.5 / Windows 0.9.5
 
 Smooth notch silhouettes and hover expansion, always-visible slim lyrics, independent blurred album-art controls, and continuous album-background crossfades through loading and rapid song changes. Reduce Motion is respected. Minimum supported versions are Mac 1.8.5 and Windows 0.9.5. Earlier updater-enabled versions must update after receiving the signed policy. Settings are preserved.
+
+## Required complete notch update — Mac 1.8.6 / Windows 0.9.6
+
+Includes compact album covers and smaller playback indicators, camera-aware MacBook placement, always-visible slim lyrics, smooth hover expansion and song-position seeking. Adds Black, Transparent and Glass backgrounds with independent tint/opacity, while retaining customizable blurred album artwork and smooth crossfades. Mac uses native blur and compositor-driven indicator animation; Windows uses glassmorphic translucency. Redundant hidden-control, geometry, lyric and Studio work is reduced. Reduce Motion and Reduce Transparency are respected. Saved settings and presets are preserved.
+
+The signed policies require Mac 1.8.6 and Windows 0.9.6 after an authenticated update check. Builds without the updater require one manual installation.

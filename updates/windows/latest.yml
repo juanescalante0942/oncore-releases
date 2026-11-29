@@ -1,8 +1,8 @@
-version: 0.9.5
+version: 0.9.6
 files:
-  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.5/Oncore-Setup-0.9.5-x64.exe
-    sha512: RIc6JSWc+UjEHFMxd6bLSZfDiIp5jJpabLQqvF1UvxvmTytNf0sOUKYG9f7G8WWC4jG1nqZI8Mh5k5NvA9HLyA==
-    size: 156609043
-path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.5/Oncore-Setup-0.9.5-x64.exe
-sha512: RIc6JSWc+UjEHFMxd6bLSZfDiIp5jJpabLQqvF1UvxvmTytNf0sOUKYG9f7G8WWC4jG1nqZI8Mh5k5NvA9HLyA==
-releaseDate: '2026-11-29T01:23:42.166Z'
+  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.6/Oncore-Setup-0.9.6-x64.exe
+    sha512: S4WKLa7jVJFh//u3I72WciR87msrGHGdU/KPYV/iP2nPMclKii/smP/gp/PE7Lthqg11UyJ7QzhpdnZvKeioMg==
+    size: 156610625
+path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.6/Oncore-Setup-0.9.6-x64.exe
+sha512: S4WKLa7jVJFh//u3I72WciR87msrGHGdU/KPYV/iP2nPMclKii/smP/gp/PE7Lthqg11UyJ7QzhpdnZvKeioMg==
+releaseDate: '2026-11-29T02:25:20.633Z'
