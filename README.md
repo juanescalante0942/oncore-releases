@@ -6,9 +6,9 @@ Application and website source code are private. This repository contains distri
 
 ## macOS
 
-Apple Silicon, macOS 13 or later. Version 1.8.7. Ad-hoc signed; not Apple-notarized.
+Apple Silicon, macOS 13 or later. Version 1.8.8. Ad-hoc signed; not Apple-notarized.
 
-[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.7/Oncore-1.8.7-mac-arm64.dmg)
+[Download DMG](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.8/Oncore-1.8.8-mac-arm64.dmg)
 
 With Homebrew installed:
 
@@ -18,9 +18,9 @@ brew install --cask juanescalante0942/tap/oncore
 
 ## Windows
 
-Experimental x64 build, version 0.9.7. Unsigned installer.
+Experimental x64 build, version 0.9.8. Unsigned installer.
 
-[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.7/Oncore-Setup-0.9.7-x64.exe)
+[Download installer](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.8/Oncore-Setup-0.9.8-x64.exe)
 
 [WinGet draft submission #490118](https://github.com/microsoft/winget-pkgs/pull/490118) is pending Windows install validation, owner completion of Microsoft’s contributor agreement, and Microsoft review/indexing. Use the direct installer until the package is available in the catalog. The intended package ID is `JuanEscalante.Oncore`.
 
@@ -65,3 +65,7 @@ The signed policies require Mac 1.8.6 and Windows 0.9.6 after an authenticated u
 Clear section dividers, contextual page headings and grouped sidebar navigation make settings easier to scan. Notch stays inside Layout with separate Compact size, Hover expansion, Surface and Album artwork groups. Floating overlay controls are explicitly scoped. App and Studio task groups, selected native sub-tabs, responsive Windows controls and reduced-motion navigation feedback improve usability. Windows also restores the upward lyric slide for Smooth lyric motion, including notch mode. Existing settings and presets are preserved.
 
 The signed policies require Mac 1.8.7 and Windows 0.9.7 after an authenticated update check. Builds without the updater require one manual installation.
+
+## Overlay placement fix — Mac 1.8.8 / Windows 0.9.8
+
+Floating overlay placement is saved across restarts and updates, including intentional offscreen placement. Notch layout keeps the floating position separately. Windows captures the final position before shutdown; macOS migrates the existing saved frame into explicit placement preferences. Existing settings and presets are preserved. These releases are optional for the previous required versions.
