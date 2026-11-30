@@ -68,4 +68,4 @@ The signed policies require Mac 1.8.7 and Windows 0.9.7 after an authenticated u
 
 ## Overlay placement fix — Mac 1.8.8 / Windows 0.9.8
 
-Floating overlay placement is saved across restarts and updates, including intentional offscreen placement. Notch layout keeps the floating position separately. Windows captures the final position before shutdown; macOS migrates the existing saved frame into explicit placement preferences. Existing settings and presets are preserved. These releases are optional for the previous required versions.
+Floating overlay placement is saved across restarts and updates, including intentional offscreen placement. Notch layout keeps the floating position separately. Windows captures the final position before shutdown; macOS migrates the existing saved frame into explicit placement preferences. Existing settings and presets are preserved. The signed policies require macOS 1.8.8 and Windows 0.9.8. Earlier updater-enabled versions must update to continue after receiving the authenticated policy. Builds without the updater require a manual installation.
