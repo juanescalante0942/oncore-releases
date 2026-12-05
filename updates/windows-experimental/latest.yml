@@ -1,8 +1,8 @@
-version: 0.10.11
+version: 0.10.12
 files:
-  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.10.11-experimental/Oncore-Setup-0.10.11-experimental-x64.exe
-    sha512: jkZ/6tvuHeYhdLzRHRf4Gtl7+agmZIEdObGbboeib2qrYluULry2KRcWphckfqH8sDFDB08qG+7y3fFo/uToQw==
-    size: 214322687
-path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.10.11-experimental/Oncore-Setup-0.10.11-experimental-x64.exe
-sha512: jkZ/6tvuHeYhdLzRHRf4Gtl7+agmZIEdObGbboeib2qrYluULry2KRcWphckfqH8sDFDB08qG+7y3fFo/uToQw==
-releaseDate: '2026-12-05T01:50:11.938Z'
+  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.10.12-experimental/Oncore-Setup-0.10.12-experimental-x64.exe
+    sha512: Se5833JLdinU9UCoVnxqXLRN7ZvnnO2CaYnQtLE+J1VPJeZ0IYBcbDJRjsbrO4v+iff5KknqRMIoI5376YijgQ==
+    size: 214323909
+path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.10.12-experimental/Oncore-Setup-0.10.12-experimental-x64.exe
+sha512: Se5833JLdinU9UCoVnxqXLRN7ZvnnO2CaYnQtLE+J1VPJeZ0IYBcbDJRjsbrO4v+iff5KknqRMIoI5376YijgQ==
+releaseDate: '2026-12-05T14:11:50.788Z'
