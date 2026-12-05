@@ -1,8 +1,8 @@
-version: 0.9.16
+version: 0.9.17
 files:
-  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.16/Oncore-Setup-0.9.16-x64.exe
-    sha512: P3xMPcY9FX6ykgFnxQly30nTUDNESNp9p6kf3EqsPXfvboTTYI9AnLFHpl9YlvNrTSr3DRyW8ftk/DFZQST+IA==
-    size: 159063182
-path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.16/Oncore-Setup-0.9.16-x64.exe
-sha512: P3xMPcY9FX6ykgFnxQly30nTUDNESNp9p6kf3EqsPXfvboTTYI9AnLFHpl9YlvNrTSr3DRyW8ftk/DFZQST+IA==
-releaseDate: '2026-12-04T09:45:27.031Z'
+  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.17/Oncore-Setup-0.9.17-x64.exe
+    sha512: k+pJ37sptiqeSy+T/zLae4lnmxM5w9MqPB9jEAnZFuGIHIqatWdjGMkEoVZZrqpRMaS9bZFaaVQ4K+O/GFtYHw==
+    size: 159063438
+path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.17/Oncore-Setup-0.9.17-x64.exe
+sha512: k+pJ37sptiqeSy+T/zLae4lnmxM5w9MqPB9jEAnZFuGIHIqatWdjGMkEoVZZrqpRMaS9bZFaaVQ4K+O/GFtYHw==
+releaseDate: '2026-12-05T01:06:57.596Z'
