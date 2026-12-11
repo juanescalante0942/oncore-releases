@@ -61,7 +61,7 @@ Two ways in:
 | --- | --- | --- |
 | ✅ **macOS** · Apple Silicon, macOS 13+ | 1.8.11 | [Oncore-1.8.11-mac-arm64.dmg](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.11/Oncore-1.8.11-mac-arm64.dmg) |
 | ✅ **Windows** · x64 | 0.9.14 | [Oncore-Setup-0.9.14-x64.exe](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.14/Oncore-Setup-0.9.14-x64.exe) |
-| 🧪 **Linux** · x64 `.deb`, Spotify only | 0.10.3 | [Oncore-0.10.3-experimental-linux-amd64.deb](https://github.com/juanescalante0942/oncore-releases/releases/download/linux-v0.10.3-experimental/Oncore-0.10.3-experimental-linux-amd64.deb) |
+| 🧪 **Linux** · x64 `.deb`, Spotify only | 0.10.17 | [Oncore-0.10.17-experimental-linux-amd64.deb](https://github.com/juanescalante0942/oncore-releases/releases/download/linux-v0.10.17-experimental/Oncore-0.10.17-experimental-linux-amd64.deb) |
 
 ✅ Supported · 🧪 Experimental
 
@@ -80,7 +80,7 @@ Coming soon. The package (`JuanEscalante.Oncore`) is in [draft submission](https
 ### Linux
 
 ```sh
-sudo apt install ./Oncore-0.10.3-experimental-linux-amd64.deb
+sudo apt install ./Oncore-0.10.17-experimental-linux-amd64.deb
 ```
 
 The Linux build follows the Spotify desktop app through MPRIS. It doesn't update itself yet: install a newer `.deb` to update.
