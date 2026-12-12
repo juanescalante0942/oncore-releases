@@ -11,8 +11,8 @@
 
 <p align="center">
   <a href="https://github.com/juanescalante0942/oncore-releases/releases"><img src="https://img.shields.io/github/downloads/juanescalante0942/oncore-releases/total?style=flat&logo=github&logoColor=F8F8F8&label=Downloads&labelColor=212123&color=E5383B" alt="Total downloads" /></a>
-  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/mac-v1.8.17"><img src="https://img.shields.io/badge/macOS-1.8.17-E5383B?style=flat&logo=apple&logoColor=F8F8F8&labelColor=212123" alt="macOS 1.8.17" /></a>
-  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/windows-v0.9.14"><img src="https://img.shields.io/badge/Windows-0.9.14-E5383B?style=flat&logo=windows&logoColor=F8F8F8&labelColor=212123" alt="Windows 0.9.14" /></a>
+  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/mac-v1.8.19"><img src="https://img.shields.io/badge/macOS-1.8.19-E5383B?style=flat&logo=apple&logoColor=F8F8F8&labelColor=212123" alt="macOS 1.8.19" /></a>
+  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/windows-v0.9.30"><img src="https://img.shields.io/badge/Windows-0.9.30-E5383B?style=flat&logo=windows&logoColor=F8F8F8&labelColor=212123" alt="Windows 0.9.30" /></a>
   <a href="#homebrew"><img src="https://img.shields.io/badge/Homebrew-cask-E5383B?style=flat&logo=homebrew&logoColor=F8F8F8&labelColor=212123" alt="Homebrew cask" /></a>
   <img src="https://img.shields.io/badge/Price-Free-E5383B?style=flat&labelColor=212123" alt="Free" />
 </p>
@@ -59,9 +59,9 @@ Two ways in:
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| ✅ **macOS** · Apple Silicon, macOS 13+ | 1.8.17 | [Oncore-1.8.17-mac-arm64.dmg](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.17/Oncore-1.8.17-mac-arm64.dmg) |
-| ✅ **Windows** · x64 | 0.9.14 | [Oncore-Setup-0.9.14-x64.exe](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.14/Oncore-Setup-0.9.14-x64.exe) |
-| 🧪 **Linux** · x64 `.deb` | 0.10.18 | [Oncore-0.10.18-experimental-linux-amd64.deb](https://github.com/juanescalante0942/oncore-releases/releases/download/linux-v0.10.18-experimental/Oncore-0.10.18-experimental-linux-amd64.deb) |
+| ✅ **macOS** · Apple Silicon, macOS 13+ | 1.8.19 | [Oncore-1.8.19-mac-arm64.dmg](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.19/Oncore-1.8.19-mac-arm64.dmg) |
+| ✅ **Windows** · x64 | 0.9.30 | [Oncore-Setup-0.9.30-x64.exe](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.30/Oncore-Setup-0.9.30-x64.exe) |
+| 🧪 **Linux** · x64 `.deb` | 0.10.21 | [Oncore-0.10.21-experimental-linux-amd64.deb](https://github.com/juanescalante0942/oncore-releases/releases/download/linux-v0.10.21-experimental/Oncore-0.10.21-experimental-linux-amd64.deb) |
 
 ✅ Supported · 🧪 Experimental
 
@@ -80,7 +80,7 @@ Coming soon. The package (`JuanEscalante.Oncore`) is in [draft submission](https
 ### Linux
 
 ```sh
-sudo apt install ./Oncore-0.10.18-experimental-linux-amd64.deb
+sudo apt install ./Oncore-0.10.21-experimental-linux-amd64.deb
 ```
 
 The Linux build follows the Spotify desktop app through MPRIS. It doesn't update itself yet: install a newer `.deb` to update.
