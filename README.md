@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/juanescalante0942/oncore-releases/releases"><img src="https://img.shields.io/github/downloads/juanescalante0942/oncore-releases/total?style=flat&logo=github&logoColor=F8F8F8&label=Downloads&labelColor=212123&color=E5383B" alt="Total downloads" /></a>
-  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/mac-v1.8.22"><img src="https://img.shields.io/badge/macOS-1.8.22-E5383B?style=flat&logo=apple&logoColor=F8F8F8&labelColor=212123" alt="macOS 1.8.22" /></a>
+  <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/mac-v1.8.23"><img src="https://img.shields.io/badge/macOS-1.8.23-E5383B?style=flat&logo=apple&logoColor=F8F8F8&labelColor=212123" alt="macOS 1.8.23" /></a>
   <a href="https://github.com/juanescalante0942/oncore-releases/releases/tag/windows-v0.9.32"><img src="https://img.shields.io/badge/Windows-0.9.32-E5383B?style=flat&logo=windows&logoColor=F8F8F8&labelColor=212123" alt="Windows 0.9.32" /></a>
   <a href="#homebrew"><img src="https://img.shields.io/badge/Homebrew-cask-E5383B?style=flat&logo=homebrew&logoColor=F8F8F8&labelColor=212123" alt="Homebrew cask" /></a>
   <img src="https://img.shields.io/badge/Price-Free-E5383B?style=flat&labelColor=212123" alt="Free" />
@@ -59,7 +59,7 @@ Two ways in:
 
 | Platform | Version | Download |
 | --- | --- | --- |
-| ✅ **macOS** · Apple Silicon, macOS 13+ | 1.8.22 | [Oncore-1.8.22-mac-arm64.dmg](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.22/Oncore-1.8.22-mac-arm64.dmg) |
+| ✅ **macOS** · Apple Silicon, macOS 13+ | 1.8.23 | [Oncore-1.8.23-mac-arm64.dmg](https://github.com/juanescalante0942/oncore-releases/releases/download/mac-v1.8.23/Oncore-1.8.23-mac-arm64.dmg) |
 | ✅ **Windows** · x64 | 0.9.32 | [Oncore-Setup-0.9.32-x64.exe](https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.32/Oncore-Setup-0.9.32-x64.exe) |
 | 🧪 **Linux** · x64 `.deb` | 0.10.23 | [Oncore-0.10.23-experimental-linux-amd64.deb](https://github.com/juanescalante0942/oncore-releases/releases/download/linux-v0.10.23-experimental/Oncore-0.10.23-experimental-linux-amd64.deb) |
 
