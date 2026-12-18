@@ -1,8 +1,8 @@
-version: 0.9.32
+version: 0.9.33
 files:
-  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.32/Oncore-Setup-0.9.32-x64.exe
-    sha512: /GCWtDNpKSFamnVXxDehaY9MlBnoTPak1iy4t1cn/0E89JjdKLJTUCvRiyrFJukIV35rCOI+8q7GWaQzqC+uGw==
-    size: 215092414
-path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.32/Oncore-Setup-0.9.32-x64.exe
-sha512: /GCWtDNpKSFamnVXxDehaY9MlBnoTPak1iy4t1cn/0E89JjdKLJTUCvRiyrFJukIV35rCOI+8q7GWaQzqC+uGw==
-releaseDate: '2026-12-13T07:15:14.859Z'
+  - url: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.33/Oncore-Setup-0.9.33-x64.exe
+    sha512: Gpeqqdm2HqqS1Nufv1pR0ALNZf7/NH6IdmJIFjjAhn2FyvUIUMQ3nR7ibpNkGRj//Zc4Rr+RaiCCqKmO6NN8iw==
+    size: 215092854
+path: https://github.com/juanescalante0942/oncore-releases/releases/download/windows-v0.9.33/Oncore-Setup-0.9.33-x64.exe
+sha512: Gpeqqdm2HqqS1Nufv1pR0ALNZf7/NH6IdmJIFjjAhn2FyvUIUMQ3nR7ibpNkGRj//Zc4Rr+RaiCCqKmO6NN8iw==
+releaseDate: '2026-12-18T14:32:38.502Z'
