@@ -75,7 +75,13 @@ brew install --cask juanescalante0942/tap/oncore
 
 ### WinGet
 
-Coming soon. The package (`JuanEscalante.Oncore`) is in [draft submission](https://github.com/microsoft/winget-pkgs/pull/490118) and waiting on Microsoft's review. Use the installer above for now.
+On Windows x64 with [WinGet](https://learn.microsoft.com/windows/package-manager/winget/):
+
+```powershell
+winget install --id JuanEscalante.Oncore -e
+```
+
+WinGet can trail the newest release while Microsoft reviews it. Oncore offers the update when you open it.
 
 ### Linux
 
